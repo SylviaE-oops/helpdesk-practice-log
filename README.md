@@ -15,9 +15,9 @@ This repo is meant to show:
 
 *(Add 2–3 sentences here: your background, what you're transitioning from, and what kind of IT support role you're targeting.)*
 
-- 🔗 [LinkedIn](#)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/asibong-ephraim)
 - 🔗 [Portfolio / Resume](#)
-- 📧 your.email@example.com
+- 📧 ephraimasibong@gmail.com
 
 ## Ticket Log
 
