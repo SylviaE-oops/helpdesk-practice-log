@@ -13,7 +13,7 @@ This repo is meant to show:
 
 ## About me
 
-*(Add 2–3 sentences here: your background, what you're transitioning from, and what kind of IT support role you're targeting.)*
+I’m a Computer Science graduate transitioning into IT support, where I can use my technical and problem-solving skills in a practical environment. I’m looking for an entry-level Help Desk or IT Support role where I can continue learning and helping people solve technical issues.
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/asibong-ephraim)
 - 🔗 [Portfolio / Resume](#)
