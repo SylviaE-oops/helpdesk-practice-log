@@ -1,0 +1,42 @@
+# Ticket: Clock on my computer is wrong and my meetings are all messed up
+
+**Date:** 2026-08-26
+**Category:** Hardware / Software / Network / Account & Access / Security
+**Priority:** Low / Medium / High / Critical
+**Tools used:**
+
+## Symptom reported by user
+
+*What did the "user" say was wrong? Write it like a real ticket description.*
+The user's computer system time is incorrect. User states "The clock on my computer is wrong! I'm in Central time but somehow my computer is set to Eastern. The minutes look off too by a couple. All my Team Chat meetings are showing up at the wrong times and I missed one already."
+
+## Initial triage
+
+*What questions did you ask or check first? What info did you gather before troubleshooting?*
+- Asked if they have checked their computer settings
+
+## Troubleshooting steps taken
+
+1. Remote Suport and connected to the user's PC
+2. Settings -> Time & Language 
+3. Change the timezon from Eastern to Central 
+4. Click "Sync Clock Now" to fix the time offset 
+5. Confirm both timezone and clock are correct 
+
+## Root cause
+
+*What was actually wrong?*
+Wrong timezone and a clock drift 
+
+## Time to resolve
+
+*Rough estimate — good practice for SLA awareness.*
+~ 1 minute
+
+## What I'd do differently / lesson learned
+
+*Even on tickets you solved cleanly — what would you do faster, ask sooner, or document better next time?*
+- Timezone and clock drift are two separate issues that need different fixes 
+
+## Skills demonstrated
+Troubleshooting, Remote Technical Support, Windows System Configuration
