@@ -1,0 +1,58 @@
+# Ticket: Cannot access email on mobile device
+
+**Date:** 2026-08-24
+**Category:**  Account & Access
+**Priority:** Medium
+**Tools used:** Active Directory Users
+
+## Symptom reported by user
+
+*What did the "user" say was wrong? Write it like a real ticket description.*
+This user can't get into their work email. 
+
+
+## Initial triage
+
+*What questions did you ask or check first? What info did you gather before troubleshooting?*
+- Confirmed username and employee ID
+- Verified identity per standard verification steps
+
+## Troubleshooting steps taken
+
+1. Open Team Chate and asked if they can email on any other device
+2. They can't get into their email anywhere, so it is an account issue, not a phone issue
+3. Open Tools -> Directory and search for the employee 
+4. Send a verification code to confirm their identity 
+5. Reset the password  and share it over Team Chat
+
+
+## Root cause
+
+*What was actually wrong?*
+The password expired. 
+
+## Resolution
+
+*What fixed it? Include exact steps/commands if relevant.*
+
+- Located the user's account in Active Directory Users (Tools -> Directory -> search by username).
+- Verified the user's identity via the verification code sent to their alternate contact.
+- Reset the account password using the AD reset function and created a temporary password.
+- Confirmed the account was not locked and removed any expiration-related flags.
+- Instructed the user to sign in and immediately change their password; verified they could access email on mobile and web.
+- Monitored mail flow for a short period and closed the ticket after successful authentication and message delivery.
+
+## Time to resolve
+
+*Rough estimate — good practice for SLA awareness.*
+~ 5 minutes 
+
+## Skills demonstrated
+
+*Tags for the skills-tracker, e.g.: Active Directory, Remote Desktop, Password Policy, Customer Communication*
+
+- Active Directory
+- Account Management
+- Password Reset
+- Customer Communication
+- Troubleshooting
